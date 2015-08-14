@@ -1,2 +1,2 @@
-// RCON - remote console password.
-rcon_password "<rconpassword>"
+> // RCON - remote console password.
+> rcon_password "<rconpassword>"
